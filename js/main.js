@@ -2,7 +2,7 @@
   "use strict";
 
   // Numéro WhatsApp de Meli Évasion (format international, sans "+" ni espaces)
-  var WHATSAPP_NUMBER = "261379312622";
+  var WHATSAPP_NUMBER = "261379212622";
 
   /* ---------- Construction des liens WhatsApp à partir de data-wa-msg ---------- */
   function wireWhatsappLinks() {
