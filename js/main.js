@@ -135,7 +135,7 @@
       meta: "Journée ou demi-journée",
       desc: "Réserve marine : tortues, poissons tropicaux et fonds coralliens protégés.",
       anchor: "#excursion-tanikely",
-      waMsg: "Bonjour, je suis intéressé(e) par l'excursion à Nosy Tanikely. Pouvez-vous m'indiquer les disponibilités ?"
+      waMsg: "Manao ahoana, liana amin'ny dia any Nosy Tanikely aho. Mba azonao lazaina ve ny andro malalaka?"
     },
     {
       coords: [-13.4667, 48.355],
@@ -145,7 +145,7 @@
       meta: "Demi-journée",
       desc: "Village, parc à lémuriens en semi-liberté et snorkeling à deux pas du port d'attache.",
       anchor: "#excursion-komba",
-      waMsg: "Bonjour, je suis intéressé(e) par le tour de Nosy Komba. Pouvez-vous m'indiquer les disponibilités ?"
+      waMsg: "Manao ahoana, liana amin'ny dia manodidina an'i Nosy Komba aho. Mba azonao lazaina ve ny andro malalaka?"
     },
     {
       coords: [-13.4249, 48.3633],
@@ -155,7 +155,7 @@
       meta: "Demi-journée",
       desc: "Le petit îlot au phare entre Nosy Be et Nosy Komba, sanctuaire d'oiseaux marins.",
       anchor: "#excursion-vorona",
-      waMsg: "Bonjour, je suis intéressé(e) par l'excursion à Nosy Vorona. Pouvez-vous m'indiquer les disponibilités ?"
+      waMsg: "Manao ahoana, liana amin'ny dia any Nosy Vorona aho. Mba azonao lazaina ve ny andro malalaka?"
     },
     {
       coords: [-13.7167, 48.2],
@@ -165,7 +165,7 @@
       meta: "Journée complète",
       desc: "Tortues terrestres et cascade sur la grande terre : une sortie loin des sentiers battus.",
       anchor: "#excursion-mamoko",
-      waMsg: "Bonjour, je suis intéressé(e) par l'excursion à Nosy Mamoko. Pouvez-vous m'indiquer les disponibilités ?"
+      waMsg: "Manao ahoana, liana amin'ny dia any Nosy Mamoko aho. Mba azonao lazaina ve ny andro malalaka?"
     },
     {
       coords: [-13.5833, 47.8167],
@@ -175,7 +175,7 @@
       meta: "Journée complète (départ tôt)",
       desc: "Sa langue de sable de 2 km entre deux îlots, l'une des plus belles vues de l'archipel.",
       anchor: "#excursion-iranja",
-      waMsg: "Bonjour, je suis intéressé(e) par l'excursion à Nosy Iranja. Pouvez-vous m'indiquer les disponibilités ?"
+      waMsg: "Manao ahoana, liana amin'ny dia any Nosy Iranja aho. Mba azonao lazaina ve ny andro malalaka?"
     },
     {
       coords: [-12.9, 48.6],
@@ -185,7 +185,7 @@
       meta: "Journée complète (départ tôt)",
       desc: "Un archipel plus au nord aux fonds marins spectaculaires : notre sortie la plus aventureuse.",
       anchor: "#excursion-mitsio",
-      waMsg: "Bonjour, je suis intéressé(e) par l'excursion à Nosy Mitsio. Pouvez-vous m'indiquer les disponibilités ?"
+      waMsg: "Manao ahoana, liana amin'ny dia any Nosy Mitsio aho. Mba azonao lazaina ve ny andro malalaka?"
     },
     {
       coords: [-13.46, 48.34],
@@ -195,7 +195,7 @@
       meta: "Environ 2 heures",
       desc: "Sortie courte et conviviale pour profiter du coucher de soleil sur l'océan.",
       anchor: "#excursion-coucher-soleil",
-      waMsg: "Bonjour, je suis intéressé(e) par la croisière Coucher de soleil en mer. Pouvez-vous m'indiquer les disponibilités ?"
+      waMsg: "Manao ahoana, liana amin'ny dia mizaha ny filentehan'ny masoandro an-dranomasina aho. Mba azonao lazaina ve ny andro malalaka?"
     },
     {
       coords: [-13.47, 48.35],
@@ -205,7 +205,7 @@
       meta: "Durée flexible",
       desc: "Bateau privatisé et itinéraire personnalisé pour votre groupe.",
       anchor: "#excursion-prive",
-      waMsg: "Bonjour, je souhaiterais organiser une excursion privée sur-mesure avec Meli Évasion. Pouvez-vous me donner plus d'informations ?"
+      waMsg: "Manao ahoana, te handamina dia manokana an-tsambo miaraka amin'ny Meli Évasion aho. Mba azonao omena fanazavana fanampiny ve?"
     }
   ];
 
@@ -319,8 +319,8 @@
     grid.innerHTML = items.map(function (item) {
       if (!item || !item.id) return "";
       var cats = Array.isArray(item.categories) ? item.categories.join(" ") : (item.categories || "");
-      var waMsg = "Bonjour, je suis intéressé(e) par l'excursion " + (item.title || "") +
-        ". Pouvez-vous m'indiquer les disponibilités ?";
+      var waMsg = "Manao ahoana, liana amin'ny dia « " + (item.title || "") +
+        " » aho. Mba azonao lazaina ve ny andro malalaka?";
       return (
         '<article class="card reveal" id="excursion-' + escapeHtml(item.id) + '" data-categories="' + escapeHtml(cats) + '" data-dest="' + escapeHtml(item.id) + '">' +
           '<div class="card-media" data-fallback-icon="icon-mask">' +
